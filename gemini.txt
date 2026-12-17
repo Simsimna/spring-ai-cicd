@@ -1,0 +1,22 @@
+1. google ai studio 로그인
+2. 왼쪽 메뉴에서 DashBoard
+3. 오른쪽 위에 api키 만들기 클릭
+4. 키 이름 지정 (아무거나) / 가져온 프로젝트 선택 -> 프로젝트 만들기 -> (아무거나) -> 키 만들기
+5. api 키 복사
+
+----
+
+pom.xml
+
+<dependency>
+    <groupId>org.springframework.ai</groupId>
+    <artifactId>spring-ai-starter-model-google-genai</artifactId>
+</dependency>
+
+----
+
+application.properties
+
+spring.ai.google.genai.chat.model=gemini-3.5-flash-lite
+spring.ai.google.genai.api-key={키 붙여넣기}
+
